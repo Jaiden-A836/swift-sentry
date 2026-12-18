@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Swift Sentry",
+    "slug": "swift-sentry",
+    "genre": "utility",
+    "seed": 794385926,
+    "os_target": "all",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "log_scanner",
+        "name": "Log Scanner",
+        "desc": "Parse files for ERROR and WARN lines"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "dry_run_first",
+        "name": "Dry-Run Guard",
+        "desc": "Preview actions before applying"
+      },
+      "style": {
+        "slot": "style",
+        "id": "soft",
+        "name": "Soft Cards",
+        "desc": "Rounded cards with generous spacing",
+        "extra": {
+          "font": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "pad": "16px",
+          "radius": "14px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "ice_console",
+        "name": "Ice Console",
+        "desc": "Cyan on midnight teal",
+        "extra": {
+          "accent": "#67E8F9",
+          "bg": "#0C1A24",
+          "danger": "#FDA4AF",
+          "text": "#DDF8FC"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 23,
+      "name_max": 44,
+      "notes_limit": 7,
+      "poll_ticks": 4,
+      "tone_shift": 0
+    },
+    "description": "Swift Sentry is a small tool built in Rust for one job: Log Scanner. Results go through Dry-Run Guard, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "42dad9650d341004210536efd0a0221a308c38892df7fe58340778920d6077e2",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "swift_sentry/__init__.py",
+    "swift_sentry/__main__.py",
+    "swift_sentry/core.py",
+    "swift_sentry/ui.py",
+    "tests/test_core.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
